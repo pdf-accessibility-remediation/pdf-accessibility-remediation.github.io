@@ -32,3 +32,4 @@ gh_edit_view_mode: "edit"
 exclude:
   - README.md
   - script/
+  - LICENSE

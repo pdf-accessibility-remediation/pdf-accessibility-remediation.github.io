@@ -74,3 +74,7 @@ If the source repository is located elsewhere, pass its path to the script:
 The script copies `_config.yml`, `_sass/`, and the source repository's `docs/` into `/tmp/pages-preview` and serves the site from that directory. After editing a documentation page in the source repository, rerun the script to preview the updated content.
 
 **Note:** The theme is downloaded from GitHub during each build, so an internet connection is required.
+
+## License
+
+Released under the MIT License, the same license as the [source repository](https://github.com/pdf-accessibility-remediation/pdf-accessibility-remediation). See [LICENSE](LICENSE).
